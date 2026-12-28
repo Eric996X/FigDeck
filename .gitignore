@@ -1,0 +1,32 @@
+# 构建产物
+build/
+.build/
+.swiftpm/
+*.app/
+*.dSYM/
+*.zip
+*.dmg
+
+# 系统与编辑器
+.DS_Store
+.vscode/
+.idea/
+
+# 密钥与证书
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# 本地配置与导出
+devices.json
+devices.last-good.json
+settings.json
+figdeck-export*.json
+*.local.json
+backups/
+*.log

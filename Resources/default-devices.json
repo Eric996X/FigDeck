@@ -1,0 +1,87 @@
+[
+  {
+    "id": "demo-host",
+    "name": "演示主机",
+    "role": "示例 · macOS",
+    "host": "100.64.0.11",
+    "lanHost": "192.0.2.11",
+    "port": 5900,
+    "note": "示例设备，请改成你自己的",
+    "actions": [
+      {
+        "title": "屏幕共享",
+        "type": "url",
+        "value": "vnc://100.64.0.11"
+      },
+      {
+        "title": "复制 IP",
+        "type": "copy",
+        "value": "100.64.0.11"
+      }
+    ]
+  },
+  {
+    "id": "demo-server",
+    "name": "演示服务器",
+    "role": "示例 · Linux",
+    "host": "192.0.2.20",
+    "port": [
+      22,
+      80
+    ],
+    "note": "示例地址不会连通",
+    "actions": [
+      {
+        "title": "打开网页",
+        "type": "url",
+        "value": "http://192.0.2.20"
+      },
+      {
+        "title": "SSH 终端",
+        "type": "url",
+        "value": "ssh://192.0.2.20"
+      }
+    ]
+  },
+  {
+    "id": "demo-storage",
+    "name": "演示 NAS",
+    "role": "示例 · 存储",
+    "host": "192.0.2.10",
+    "port": 5001,
+    "note": "示例地址不会连通",
+    "actions": [
+      {
+        "title": "打开网页",
+        "type": "url",
+        "value": "https://192.0.2.10:5001"
+      },
+      {
+        "title": "文件共享",
+        "type": "url",
+        "value": "smb://192.0.2.10"
+      }
+    ]
+  },
+  {
+    "id": "demo-windows",
+    "name": "演示 Windows",
+    "role": "示例 · 被控端",
+    "host": "",
+    "port": 3389,
+    "note": "填入地址后启用",
+    "rdid": "",
+    "actions": [
+      {
+        "title": "远程桌面",
+        "type": "rdp",
+        "value": ""
+      },
+      {
+        "title": "RustDesk",
+        "type": "rustdesk",
+        "value": ""
+      }
+    ]
+  }
+]

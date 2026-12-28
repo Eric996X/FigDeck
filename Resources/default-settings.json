@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "quickPorts": {"vnc":5900,"ssh":22,"rdp":3389,"smb":445,"dsm":5001,"panel":8080,"http":80},
+  "wol": {
+    "host": "192.0.2.10",
+    "port": 22,
+    "user": "",
+    "interface": "eth0",
+    "identityFile": "",
+    "useSudo": false
+  },
+  "subnetProbe": { "name": "内网探测目标", "host": "192.0.2.10", "port": 5001 },
+  "sortMode": "default",
+  "notifications": { "enabled": false, "confirmRounds": 2 },
+  "probe": { "intervalSeconds": 12, "timeoutSeconds": 2.5 },
+  "ui": { "diagnosticsExpanded": false },
+  "officeSubnetPrefix": "",
+  "networkMode": "auto",
+  "autoRustDeskProfile": false,
+  "wanRustDeskQuality": "balanced"
+}
